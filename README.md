@@ -4,7 +4,7 @@
 
 
 ##  About Me
-### Beyond GIS: End-to-End Geospatial Intelligence
+### End-to-End Geospatial Intelligence
 
 I work across the geospatial technology stack, connecting data engineering, spatial analysis, machine learning, and application development.
 
